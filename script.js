@@ -2,7 +2,7 @@
 class Rectangle {
 	constructor(width,height){
 		this.width=width;
-		this.heigth=height;
+		this.height=height;
 }
 	get width(){
 return this.width; 
