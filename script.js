@@ -14,7 +14,7 @@ return this.width;
 return this.width*this.height}
 }
 
-class Square extends Animal {
+class Square extends Rectangle {
 	constructor(side){
 		this.side=side;
 }
