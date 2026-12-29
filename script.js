@@ -17,6 +17,8 @@ return this.width*this.height}
 class Square extends Rectangle {
 	constructor(side){
 		this.side=side;
+		this.width=0;
+		this.height=0;
 }
 	getPerimeter(){
 		return (4*this.side)
